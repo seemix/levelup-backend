@@ -36,6 +36,13 @@ export default buildConfig({
   },
   admin: {
     user: Users.slug,
+    // The favicon is the one used by the landing page (copied from levelup-front into /public).
+    meta: {
+      icons: [
+        { rel: 'icon', type: 'image/x-icon', url: '/favicon.ico', sizes: '32x32' },
+        { rel: 'shortcut icon', type: 'image/x-icon', url: '/favicon.ico' },
+      ],
+    },
     importMap: {
       baseDir: path.resolve(dirname),
     },
